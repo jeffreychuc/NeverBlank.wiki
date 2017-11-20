@@ -15,6 +15,9 @@ Component Hierarchy
 + `NewNotebookButtonContainer` + `NewNotebookButton`
 + `NewTagButtonContainer` + `NewTagButton`
 + `CurrentViewContainer` + `CurrentViewHeader`
+    * `NoteViewContainer` + `NoteView`
+    * `NotebookViewContainer` + `NotebookView`
+    * `TagViewContainer` + `TagView`
 
 
 ## Session
