@@ -15,13 +15,17 @@ Component Hierarchy
 + `NewNotebookButtonContainer` + `NewNotebookButton`
 + `NewTagButtonContainer` + `NewTagButton`
 + `CurrentViewContainer` + `CurrentViewHeader`
-    * `NoteViewContainer` + `NoteView`
-    * `NotebookViewContainer` + `NotebookView`
-    * `TagViewContainer` + `TagView`
+
 
 
 ## Session
 + `SessionFormContainer` + `SessionForm`
 + Route: `/#/login` and `/#/signup`
 
-## Notes
+## Editor
++ `Editor`
++ Components
++ `EditorBarContainer` + `EditorBar`
++ `EditorContentContainer` + `EditorContent`
++ `EditorFooterContainer` + `EditorFooterButtons`
+
