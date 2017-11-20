@@ -36,10 +36,12 @@
 + `/login/`
 + `/signup/`
 + `/notes/:note_id`
-+ `/notes/new_note`
++ `/notes/new`
 + `/notebooks`
++ `/notebooks/new`
 + `/notebooks/:notebook_id`
 + `/notebooks/:notebook_id/:note_id`
 + `/tags`
++ `/tags/new`
 + `/tags/:tag_id`
 + `/tags/:tag_id/:note_id`
